@@ -34,6 +34,17 @@ O diretório [templates/](templates/README.md) reúne artefatos prontos para ada
 * [Scorecard de métricas](templates/scorecard-metricas.md)
 * [Política de uso de IA](templates/politica-uso-ia.md)
 
+## Slides das aulas
+
+Os decks em PowerPoint usam o template institucional e são gerados por `slides/build_slides.py`:
+
+* [Aula 1 — Categorias de ferramentas de IA assistida](slides/aula-1-categorias-de-ferramentas.pptx)
+* [Aula 2 — IA no SDLC](slides/aula-2-ia-no-sdlc.pptx)
+* [Aula 3 — Qualidade e controle](slides/aula-3-qualidade-e-controle.pptx)
+* [Aula 4 — Métricas e governança](slides/aula-4-metricas-e-governanca.pptx)
+
+Para regenerar a partir da raiz do repositório: `python slides/build_slides.py` (requer as dependências de `slides/requirements.txt`).
+
 ## Pré-requisitos
 
 * Noção de ciclo de vida de software, agilidade e fluxo de pull requests.

@@ -6,6 +6,8 @@
 ---
 **Encontro:** 2 | **Duração sugerida:** 90 min
 
+**Slides:** [aula-3-qualidade-e-controle.pptx](../../slides/aula-3-qualidade-e-controle.pptx)
+
 ### Objetivos de aprendizagem
 
 * Explicar por que mais velocidade na escrita pode degradar estabilidade quando os controles não acompanham.

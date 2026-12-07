@@ -6,6 +6,8 @@
 ---
 **Encontro:** 2 | **Duração sugerida:** 80 min
 
+**Slides:** [aula-4-metricas-e-governanca.pptx](../../slides/aula-4-metricas-e-governanca.pptx)
+
 ### Objetivos de aprendizagem
 
 * Selecionar métricas de adoção, fluxo, qualidade e experiência sem cair em antipadrões.

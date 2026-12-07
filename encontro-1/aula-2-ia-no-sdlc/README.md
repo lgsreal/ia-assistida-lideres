@@ -6,6 +6,8 @@
 ---
 **Encontro:** 1 | **Duração sugerida:** 90 min
 
+**Slides:** [aula-2-ia-no-sdlc.pptx](../../slides/aula-2-ia-no-sdlc.pptx)
+
 ### Objetivos de aprendizagem
 
 * Enxergar o impacto da IA no fluxo inteiro de desenvolvimento, não apenas na digitação de código.

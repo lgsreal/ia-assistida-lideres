@@ -6,6 +6,8 @@
 ---
 **Encontro:** 1 | **Duração sugerida:** 75 min
 
+**Slides:** [aula-1-categorias-de-ferramentas.pptx](../../slides/aula-1-categorias-de-ferramentas.pptx)
+
 ### Objetivos de aprendizagem
 
 * Distinguir os níveis de autonomia das ferramentas e os controles exigidos em cada nível.
