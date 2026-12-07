@@ -30,7 +30,7 @@ Nem todo lock-in é ruim. Integração profunda pode ser uma escolha racional. O
 
 ### Caso real de descontinuidade: Gemini CLI
 
-O Gemini CLI foi lançado em 2025 com um free tier generoso para uso individual. Menos um ano depois, em junho de 2026, o acesso gratuito individual e dos planos Google AI migrou para outro produto: o Antigravity CLI. O Gemini CLI não simplesmente "sumiu" — segue open source e atende cenários específicos — mas o caminho recomendado para muitos usuários mudou.
+O Gemini CLI foi lançado em 2025 com um free tier generoso para uso individual. Menos de um ano depois, em junho de 2026, o acesso gratuito individual e dos planos Google AI migrou para outro produto: o Antigravity CLI. O Gemini CLI não simplesmente "sumiu" — segue open source e atende cenários específicos — mas o caminho recomendado para muitos usuários mudou.
 
 A lição não é evitar ferramentas novas. É não confundir conveniência de produto com patrimônio da engenharia. Padronize artefatos portáteis — `AGENTS.md`, testes, pipeline, convenções, prompts documentados e evidências — em vez de depender de uma feature ou plano específico. Assim, quando o fornecedor renomeia, empacota ou descontinua uma superfície, o processo sobrevive.
 

@@ -25,7 +25,7 @@ Rankings de modelos e ferramentas envelhecem rapidamente. O líder precisa de um
 
 Escala de notas: 1 fraco, 3 adequado, 5 excelente. O exemplo abaixo **não é uma recomendação de compra**; apenas demonstra o método.
 
-| Critério | Peso | Ferramenta A | Ponderado A | Ferramenta B | Ponderado B | Antigravity | Ponderado Antigravity |
+| Critério | Peso | Ferramenta A | Ponderado A | Ferramenta B | Ponderado B | Ferramenta C | Ponderado C |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Segurança e privacidade | 25% | 4 | 1,00 | 3 | 0,75 | 3 | 0,75 |
 | Conformidade/LGPD | 15% | 4 | 0,60 | 3 | 0,45 | 3 | 0,45 |
