@@ -25,7 +25,7 @@ A FinancaX é uma fintech regulada com 40 desenvolvedores. O principal sistema �
 
 ### 1. Escolha de ferramenta(s) — 10 min
 
-Use a [matriz de avaliação de ferramentas](../../templates/matriz-avaliacao-ferramentas.md). Escolha uma ou duas ferramentas/categorias para o piloto. Registre pesos, notas e incógnitas. Não perca tempo procurando preço exato; avalie o mecanismo de custo e os controles.
+Use a [matriz de avaliação de ferramentas](../../templates/matriz-avaliacao-ferramentas.md). Escolha uma ou duas ferramentas/categorias para o piloto. Registre pesos, notas e incógnitas. A decisão corporativa deve considerar a **oferta enterprise**, não o free tier individual: compare, por exemplo, Copilot Business/Enterprise, Claude/Codex em oferta enterprise e Antigravity via Gemini Enterprise/Google Cloud. Não perca tempo procurando preço exato; avalie o mecanismo de custo e os controles administrativos.
 
 ### 2. Canvas do piloto — 15 min
 
@@ -61,7 +61,7 @@ Estrutura sugerida:
 
 ## Trilha técnica opcional
 
-Configure o AI Code Reviewer demonstrado em [05-demo-ai-code-reviewer](../aula-3-qualidade-e-controle/05-demo-ai-code-reviewer.md) em um fork descartável e anexe ao piloto: workflow, exemplo de comentário, análise de precisão/ruído e decisão sobre bloqueio ou alerta.
+Configure o AI Code Reviewer demonstrado em [05-demo-ai-code-reviewer](../aula-3-qualidade-e-controle/05-demo-ai-code-reviewer.md) em um fork descartável e anexe ao piloto: workflow, exemplo de comentário, análise de precisão/ruído e decisão sobre bloqueio ou alerta. Se desejar, use Antigravity ou Jules para gerar um PR de exemplo que o AI Code Reviewer revisará; mantenha o exercício em repositório próprio e não sensível.
 
 ## Entregável
 

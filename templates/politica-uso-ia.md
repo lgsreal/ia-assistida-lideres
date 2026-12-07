@@ -23,6 +23,8 @@ Esta política define o uso aceitável de ferramentas de inteligência artificia
 
 Ferramentas não listadas não devem receber código, documentação interna, logs, credenciais ou dados corporativos sem aprovação formal.
 
+Contas pessoais e free tiers individuais podem ser usados apenas para treinamento, estudo e código não sensível sem vínculo com a organização. É proibido usá-los para código, documentação, logs, credenciais, incidentes ou dados da organização, salvo quando a ferramenta correspondente estiver homologada sob contrato enterprise com controles administrativos. O fato de uma ferramenta ser gratuita ou estar instalada no computador corporativo não a torna aprovada.
+
 ## 4. Dados permitidos e proibidos em prompts
 
 ### Permitidos, quando necessários e em ferramenta aprovada

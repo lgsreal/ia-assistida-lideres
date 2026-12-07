@@ -48,7 +48,7 @@ A autonomia permitida deve diminuir à medida que a criticidade aumenta. Em sist
 ### Exemplo de declaração no PR
 
 ```text
-Uso de IA: Claude Code/Copilot/Codex assistiu a implementação e geração inicial de testes.
+Uso de IA: Antigravity/Claude Code/Copilot/Codex assistiu a implementação e geração inicial de testes.
 Verificação humana: revisei o diff completo; executei pytest e validei os critérios de aceite X e Y.
 Limitações: não executei teste de carga; cenário de concorrência permanece fora do escopo.
 ```

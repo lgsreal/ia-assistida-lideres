@@ -1,5 +1,5 @@
 # Navegação
-[< Anterior](03-copilot-codex-claude-code.md) | [Índice](README.md) | [Próximo >](05-discussao-ai-drift-e-lock-in.md)
+[< Anterior](03-copilot-codex-claude-code-antigravity.md) | [Índice](README.md) | [Próximo >](05-discussao-ai-drift-e-lock-in.md)
 
 ---
 
@@ -25,23 +25,23 @@ Rankings de modelos e ferramentas envelhecem rapidamente. O líder precisa de um
 
 Escala de notas: 1 fraco, 3 adequado, 5 excelente. O exemplo abaixo **não é uma recomendação de compra**; apenas demonstra o método.
 
-| Critério | Peso | Ferramenta A | Ponderado A | Ferramenta B | Ponderado B |
-|---|---:|---:|---:|---:|---:|
-| Segurança e privacidade | 25% | 4 | 1,00 | 3 | 0,75 |
-| Conformidade/LGPD | 15% | 4 | 0,60 | 3 | 0,45 |
-| Custo total | 15% | 3 | 0,45 | 4 | 0,60 |
-| Integração com stack | 15% | 5 | 0,75 | 3 | 0,45 |
-| Governança/admin | 10% | 4 | 0,40 | 3 | 0,30 |
-| Liberdade de modelo/lock-in | 10% | 2 | 0,20 | 5 | 0,50 |
-| Maturidade/suporte | 5% | 5 | 0,25 | 3 | 0,15 |
-| Curva de adoção | 5% | 4 | 0,20 | 4 | 0,20 |
-| **Total** | **100%** |  | **3,85** |  | **3,40** |
+| Critério | Peso | Ferramenta A | Ponderado A | Ferramenta B | Ponderado B | Antigravity | Ponderado Antigravity |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Segurança e privacidade | 25% | 4 | 1,00 | 3 | 0,75 | 3 | 0,75 |
+| Conformidade/LGPD | 15% | 4 | 0,60 | 3 | 0,45 | 3 | 0,45 |
+| Custo total | 15% | 3 | 0,45 | 4 | 0,60 | 5 | 0,75 |
+| Integração com stack | 15% | 5 | 0,75 | 3 | 0,45 | 4 | 0,60 |
+| Governança/admin | 10% | 4 | 0,40 | 3 | 0,30 | 3 | 0,30 |
+| Liberdade de modelo/lock-in | 10% | 2 | 0,20 | 5 | 0,50 | 4 | 0,40 |
+| Maturidade/suporte | 5% | 5 | 0,25 | 3 | 0,15 | 4 | 0,20 |
+| Curva de adoção | 5% | 4 | 0,20 | 4 | 0,20 | 5 | 0,25 |
+| **Total** | **100%** |  | **3,85** |  | **3,40** |  | **3,70** |
 
 ### Como facilitar a decisão
 
 1. Defina **restrições eliminatórias** antes das notas. Exemplo: sem SSO ou sem exclusão de treinamento, a ferramenta não entra no piloto de produção.
 2. Pese critérios conforme o contexto. Uma fintech regulada não deve usar os mesmos pesos de um hackathon interno.
-3. Execute uma prova de conceito em tarefas reais e representative: bug, feature pequena, refatoração, testes e revisão.
+3. Execute uma prova de conceito em tarefas reais e representativas: bug, feature pequena, refatoração, testes e revisão.
 4. Registre incógnitas explicitamente. Nota baixa por falta de evidência não é igual a nota baixa confirmada.
 5. Revise a matriz trimestralmente ou quando houver mudança relevante de fornecedor, preço, arquitetura ou política.
 
@@ -57,4 +57,4 @@ Qual critério deveria ser eliminatório na sua organização — e quem tem aut
 ---
 
 # Navegação
-[< Anterior](03-copilot-codex-claude-code.md) | [Índice](README.md) | [Próximo >](05-discussao-ai-drift-e-lock-in.md)
+[< Anterior](03-copilot-codex-claude-code-antigravity.md) | [Índice](README.md) | [Próximo >](05-discussao-ai-drift-e-lock-in.md)

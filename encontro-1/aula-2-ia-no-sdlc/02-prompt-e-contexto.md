@@ -51,7 +51,7 @@ Uma estrutura possível, inspirada no material base:
 └── business-rules.md   # regras de negócio e domínio
 ```
 
-Arquivos de instrução conectam esse conteúdo às ferramentas: `AGENTS.md` para Codex e diversos agentes, `CLAUDE.md` para Claude Code, `.github/copilot-instructions.md` para Copilot. O template [AGENTS.md](../../templates/AGENTS.md) mostra um formato genérico.
+Arquivos de instrução conectam esse conteúdo às ferramentas: `AGENTS.md` para Codex e diversos agentes, `CLAUDE.md` para Claude Code, `.github/copilot-instructions.md` para Copilot, e `AGENTS.md`/`GEMINI.md` para Antigravity — que também considera `.agents/AGENTS.md` e `.agents/rules/*.md`. O template [AGENTS.md](../../templates/AGENTS.md) mostra um formato genérico.
 
 ### Exemplo de prompt bem estruturado
 

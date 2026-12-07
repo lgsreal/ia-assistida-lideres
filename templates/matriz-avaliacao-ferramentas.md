@@ -28,7 +28,7 @@
 
 ## 3. Avaliação
 
-| Critério | Peso | Ferramenta 1 | Ponderado 1 | Ferramenta 2 | Ponderado 2 | Ferramenta 3 | Ponderado 3 |
+| Critério | Peso | Ferramenta 1 | Ponderado 1 | Ferramenta 2 | Ponderado 2 | Antigravity | Ponderado Antigravity |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Segurança e privacidade |  |  |  |  |  |  |  |
 | Conformidade/LGPD |  |  |  |  |  |  |  |

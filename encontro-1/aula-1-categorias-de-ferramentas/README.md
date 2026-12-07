@@ -10,14 +10,14 @@
 
 * Distinguir os níveis de autonomia das ferramentas e os controles exigidos em cada nível.
 * Mapear categorias de ferramentas sem reduzir a decisão a uma lista de produtos.
-* Comparar Copilot, Codex e Claude Code pela ótica de governança, integração e modelo de trabalho.
+* Comparar Copilot, Codex, Claude Code e Antigravity pela ótica de governança, integração e modelo de trabalho.
 * Aplicar uma matriz ponderada de escolha e reconhecer riscos de drift e lock-in.
 
 ### Conteúdo
 
 * [O espectro da assistência](01-espectro-da-assistencia.md) — 15 min
 * [Mapa de categorias](02-mapa-de-categorias.md) — 20 min
-* [Copilot, Codex e Claude Code](03-copilot-codex-claude-code.md) — 20 min
+* [Copilot, Codex, Claude Code e Antigravity](03-copilot-codex-claude-code-antigravity.md) — 20 min
 * [Critérios de escolha](04-criterios-de-escolha.md) — 10 min
 * [Discussão: AI drift e lock-in](05-discussao-ai-drift-e-lock-in.md) — 10 min
 

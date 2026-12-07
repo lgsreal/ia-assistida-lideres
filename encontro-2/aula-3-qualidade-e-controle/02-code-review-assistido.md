@@ -56,7 +56,7 @@ Regra prática: achados automáticos bloqueantes ainda precisam ser compreendido
 
 ### O segredo continua sendo contexto
 
-Uma revisão sênior não é só "ache bug". É comparar o diff com as decisões do projeto. Ferramentas que leem `AGENTS.md`, `.github/copilot-instructions.md`, `CLAUDE.md`, ADRs e convenções tendem a produzir feedback mais útil. Mesmo assim, instruções não impõem comportamento: regras críticas devem também existir em testes, linters e pipeline.
+Uma revisão sênior não é só "ache bug". É comparar o diff com as decisões do projeto. Ferramentas que leem `AGENTS.md`, `.github/copilot-instructions.md`, `CLAUDE.md`, `GEMINI.md`, `.agents/rules/*.md`, ADRs e convenções tendem a produzir feedback mais útil. Mesmo assim, instruções não impõem comportamento: regras críticas devem também existir em testes, linters e pipeline.
 
 Use o [checklist de code review com IA](../../templates/checklist-code-review-ia.md) como base operacional.
 

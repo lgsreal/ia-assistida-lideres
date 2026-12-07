@@ -11,7 +11,7 @@
 
 | Encontro | Aula | Tema | Conteúdo-chave |
 | :---: | :--- | :--- | :--- |
-| **1** | [**Aula 1**](encontro-1/aula-1-categorias-de-ferramentas/README.md) | Categorias de ferramentas de IA assistida | Copilot, Codex, Claude Code, autonomia x controle, critérios de escolha e lock-in |
+| **1** | [**Aula 1**](encontro-1/aula-1-categorias-de-ferramentas/README.md) | Categorias de ferramentas de IA assistida | Copilot, Codex, Claude Code, Antigravity, autonomia x controle, critérios de escolha e lock-in |
 | **1** | [**Aula 2**](encontro-1/aula-2-ia-no-sdlc/README.md) | IA no SDLC | Geração de código, refatoração, testes, documentação e troubleshooting |
 | **1** | [**Lab 1**](encontro-1/lab-1-do-requisito-ao-pr/README.md) | Do requisito ao PR com IA | Requisito, testes de caracterização, troubleshooting, refatoração e documentação |
 | **2** | [**Aula 3**](encontro-2/aula-3-qualidade-e-controle/README.md) | Qualidade e controle | Code review assistido, testes automatizados e definition of done |
@@ -37,8 +37,19 @@ O diretório [templates/](templates/README.md) reúne artefatos prontos para ada
 ## Pré-requisitos
 
 * Noção de ciclo de vida de software, agilidade e fluxo de pull requests.
-* Conta gratuita em pelo menos um assistente de chat: ChatGPT, Claude ou Gemini.
-* Opcional para a trilha técnica dos laboratórios: conta GitHub e acesso a GitHub Copilot, OpenAI Codex, Claude Code ou uma IDE AI-first.
+* Conta Google pessoal (`@gmail.com`, 18+) — requisito recomendado: dá acesso gratuito ao Gemini (chat), Google Antigravity e Jules. ChatGPT ou Claude podem ser usados como alternativas de chat. Atenção: contas Google Workspace corporativas recebem apenas uma cota inicial limitada e não servem como caminho recomendado para os labs individuais.
+* Opcional para as trilhas técnicas pagas ou corporativas: conta GitHub e acesso a GitHub Copilot, OpenAI Codex, Claude Code ou outra ferramenta homologada.
+
+## Ferramentas gratuitas usadas nos labs
+
+| Ferramenta | O que dá no free | Onde usamos |
+|---|---|---|
+| Google Antigravity | App, CLI, extensões e SDK; background agents, subagentes, browser use e tarefas agendadas; cota base de agente renovada semanalmente; Tab completions ilimitados; modelo Gemini 4 Hydrogen | Lab 1, Trilha B; opção para gerar PR no Lab 2 |
+| Gemini no chat | Assistente de chat para requisitos, troubleshooting, testes e documentação | Lab 1, Trilha A |
+| Jules | Agente assíncrono sobre repositório GitHub; 15 tarefas por 24h e 3 concorrentes | Lab 1, Trilha C opcional |
+| Google AI Studio | Chave gratuita da API Gemini para experimentos controlados | Demo do AI Code Reviewer na Aula 3 |
+
+*Limites verificados em dez/2026; mudam com frequência. Para uso corporativo, a decisão deve considerar a oferta enterprise e seus controles, não o free tier individual.*
 
 ## Referências consolidadas
 
@@ -74,6 +85,16 @@ O diretório [templates/](templates/README.md) reúne artefatos prontos para ada
 * [Claude Code — memória e CLAUDE.md](https://code.claude.com/docs/en/memory)
 * [Claude Code — GitHub Actions](https://code.claude.com/docs/en/github-actions)
 * [OpenAI Codex — AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+* [Google Antigravity — Pricing](https://antigravity.google/pricing/)
+* [Google Antigravity — FAQ](https://antigravity.google/docs/faq/)
+* [Google Antigravity — Remote Agents](https://antigravity.google/docs/remote-agents/)
+* [Gemini Code Assist — depreciação da edição para indivíduos](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals)
+* [Google Antigravity — Quickstart](https://antigravity.google/docs/getting-started/)
+* [Google Antigravity — Planos](https://antigravity.google/docs/plans/)
+* [Google Antigravity — Regras](https://antigravity.google/docs/rules/)
+* [Google Antigravity — Contas Google Workspace](https://antigravity.google/docs/workspace/)
+* [Gemini CLI — transição para Antigravity CLI](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity)
+* [Jules — limites de uso](https://jules.google/docs/usage-limits/)
 
 Baseado em: [AI-Driven Development](https://github.com/lgsreal/ai-driven-dev).
 

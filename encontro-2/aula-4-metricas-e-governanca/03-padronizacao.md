@@ -12,7 +12,7 @@ Sem padronização, cada desenvolvedor inventa ferramenta, prompt, nível de aut
 
 1. **Ferramentas homologadas:** catálogo por categoria e criticidade, com responsável, configuração aprovada, dados permitidos e restrições.
 2. **Política de exceção:** como solicitar nova ferramenta ou recurso, por quanto tempo, com que avaliação e quem decide.
-3. **Arquivos de contexto compartilhados:** `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md`, ADRs, padrões e comandos de verificação versionados.
+3. **Arquivos de contexto compartilhados:** `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.agents/rules/*.md`, ADRs, padrões e comandos de verificação versionados.
 4. **Biblioteca de prompts e playbooks:** exemplos curados para revisão, troubleshooting, testes, documentação e requisitos — com data, dono e observações de uso.
 5. **Champions/guilda:** pessoas que ajudam times, coletam padrões e trazem feedback para plataforma/segurança.
 6. **Enablement:** treinamento inicial, exercícios práticos, office hours e materiais por perfil.
@@ -28,11 +28,13 @@ Quando pessoas usam ferramentas não aprovadas, a primeira interpretação madur
 * monitoramento proporcional e respeitoso;
 * consequências previsíveis para uso indevido de dados sensíveis.
 
+Regra explícita recomendada: contas pessoais e free tiers são permitidos para treinamento, estudo e código não sensível; são proibidos para código, documentação, logs, credenciais ou dados da organização, salvo quando a ferramenta correspondente estiver homologada sob contrato enterprise. Uma conta pessoal gratuita não vira corporativa porque o assunto é trabalho.
+
 ### Contexto compartilhado como infraestrutura
 
 Um bom `AGENTS.md` resume layout, comandos, convenções e restrições. Arquivos complementares guardam decisões e regras de negócio. O líder deve tratar esses arquivos como infraestrutura: têm dono, revisão, teste de uso e atualização. Um arquivo de instrução obsoleto é pior que nenhum, porque ensina errado com autoridade.
 
-O [template de AGENTS.md](../../templates/AGENTS.md) pode ser adaptado por repositório. Lembre-se de que cada ferramenta tem convenções: Copilot também usa `.github/copilot-instructions.md`; Claude Code tradicionalmente usa `CLAUDE.md`; Codex usa `AGENTS.md`. O objetivo não é multiplicar documentos contraditórios, mas apontar para uma fonte de verdade.
+O [template de AGENTS.md](../../templates/AGENTS.md) pode ser adaptado por repositório. Lembre-se de que cada ferramenta tem convenções: Copilot também usa `.github/copilot-instructions.md`; Claude Code tradicionalmente usa `CLAUDE.md`; Codex usa `AGENTS.md`; Antigravity usa `AGENTS.md`/`GEMINI.md` e `.agents/rules/*.md`. O objetivo não é multiplicar documentos contraditórios, mas apontar para uma fonte de verdade.
 
 ### Biblioteca de prompts: critérios de curadoria
 

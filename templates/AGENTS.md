@@ -1,6 +1,6 @@
 # AGENTS.md — exemplo genérico de instruções para agentes
 
-> Este é um modelo de referência. Em um repositório real, mantenha-o curto, verdadeiro e atualizado. Codex lê `AGENTS.md`; Claude Code tradicionalmente lê `CLAUDE.md` e Copilot usa `.github/copilot-instructions.md`, além de suportar instruções de agente em superfícies específicas. Quando necessário, faça esses arquivos apontarem para uma fonte de verdade comum em vez de duplicar regras.
+> Este é um modelo de referência. Em um repositório real, mantenha-o curto, verdadeiro e atualizado. Codex lê `AGENTS.md`; Claude Code tradicionalmente lê `CLAUDE.md`; Copilot usa `.github/copilot-instructions.md`, além de suportar instruções de agente em superfícies específicas; Antigravity lê `AGENTS.md`/`GEMINI.md`, `.agents/AGENTS.md` e `.agents/rules/*.md`. Quando necessário, faça esses arquivos apontarem para uma fonte de verdade comum em vez de duplicar regras.
 
 ## Visão do projeto
 
