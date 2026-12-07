@@ -10,7 +10,7 @@ A adoção de IA é cheia de relatos de produtividade. Alguns são reais; muitos
 
 ### Frameworks de referência
 
-* **DORA:** mede desempenho de entrega por frequência de deploy, lead time de mudanças, taxa de falha de mudança e tempo de recuperação. São métricas de resultado do sistema de entrega, não produtividade individual.
+* **DORA:** mede desempenho de entrega por frequência de deploy, lead time de mudanças, taxa de falha de mudança e tempo de recuperação de deploy com falha; o [modelo atual](https://dora.dev/guides/dora-metrics-four-keys/) inclui também a **taxa de retrabalho de deploy** (*deployment rework rate*: deploys não planejados que acontecem em consequência de incidentes em produção), especialmente relevante quando a IA acelera a produção de código. São métricas de resultado do sistema de entrega, não produtividade individual.
 * **SPACE:** produtividade é multidimensional — satisfação e bem-estar, performance, atividade, comunicação/colaboração, eficiência/fluxo. Nenhuma métrica única representa produtividade.
 * **DevEx:** experiência do desenvolvedor pode ser analisada por feedback loops, carga cognitiva e flow state. IA pode melhorar feedback e fluxo, mas também aumentar carga de revisão e alternância de contexto.
 
