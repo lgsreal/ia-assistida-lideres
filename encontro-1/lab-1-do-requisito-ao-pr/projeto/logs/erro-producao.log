@@ -1,0 +1,11 @@
+2025-11-17 03:12:44,118 ERROR pedidos.worker worker-7 - falha ao processar pedido
+pedido_id=PED-90412 cupom=BEMVINDO10 regiao=capital
+cliente_nome=Ana Silva Ficticia cliente_email=ana.silva.ficticia@example.com cliente_cpf=529.982.247-25
+Traceback (most recent call last):
+  File "pedidos.py", line 90, in <module>
+    print(processar_pedido(pedido_demonstracao()))
+  File "pedidos.py", line 56, in processar_pedido
+    base, desconto, frete_gratis_cupom = calc(
+  File "pedidos.py", line 40, in calc
+    regra = CUPONS[c]
+KeyError: 'BEMVINDO10'
